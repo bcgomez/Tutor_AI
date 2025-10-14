@@ -1,0 +1,4 @@
+id,tipo,enunciado,respuesta
+1,ecuacion_lineal,Resuelve: 2x + 4 = 10,x = 3
+2,producto_notable,Expande: (x + 2)^2,x^2 + 4x + 4
+3,simplificacion,Simplifica: (2x^2 + 4x)/2,x^2 + 2x
